@@ -25,3 +25,14 @@ public function store(PostStoreRequest $request)
     ]);
 }
 ```
+
+# Installation
+You can add this package through composer, using the require command:
+```sh
+composer require irealworlds/laravel-attribute-requests
+```
+
+If you want to modify the configuration file, you can first publish it using the `vendor:publish` command:
+```sh
+php artisan vendor:publish --tag=configuration --provider=AttributeRequestServiceProvider
+```
