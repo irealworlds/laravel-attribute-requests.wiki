@@ -50,3 +50,9 @@ Here is a list of default mapper implementations and types they are implicitly a
 | `StandardObjectRequestPropertyMapper` | `object` |
 | `ComplexObjectRequestPropertyMapper` | Classes that have no required constructor parameters | 
 | `DirectRequestPropertyMapper` | Any other cases | This mapper directly assigns the received value without any manipulations
+
+### Scaffolding
+In order to create a new request mapper, you can either create the class directly, or you can use the new generator command included in this package:
+```sh
+php artisan make:request-mapper <mapper-name>
+```
