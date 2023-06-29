@@ -3,6 +3,9 @@ The Laravel Attribute Requests Package simplifies the process of handling and va
 
 Instead of working directly with arrays and magic strings when consuming and validating requests, you can define dedicated DTO classes for each specific request, encapsulating all the required input fields and validation rules related to that request. This approach helps improve the maintainability, readability, and testability of your codebase, while also easing development by helping IDEs provide useful hints while you develop.
 
+This way, you can leverage the power of PHP's type hinting to enforce the type of each attribute, preventing potential type-related errors.
+Moreover, you can apply validation expressively, using PHP attributes with Laravel's built-in and custom validation rules.
+
 # Example Usage
 Defining requests is as simple as creating a class and decorating its properties for validation.
 For example:
